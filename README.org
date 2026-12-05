@@ -1,0 +1,8 @@
+* Advent of Code 2026
+
+Peek at your own peril.
+
+#+BEGIN_SRC bash
+  $CC answer1.c -o answer1
+  ./answer1 < aoc_input.txt
+#+END_SRC
