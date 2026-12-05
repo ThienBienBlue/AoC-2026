@@ -6,7 +6,7 @@ Written in C. Each C file is compiled standalone using only the standard library
   $CC -Wall -Wextra answer1.c -o answer1
   ./answer1 < aoc_input.txt
 
-  ,# All solutions read from stdin. Feel free to use heredocs for testing inputs from the command line.
+  # All solutions read from stdin. Feel free to use heredocs for testing inputs from the command line.
   ./answer << EOF
   my
   custom
